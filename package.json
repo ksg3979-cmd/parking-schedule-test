@@ -1,0 +1,6 @@
+{
+  "name": "parking-schedule-test",
+  "private": true,
+  "type": "module",
+  "dependencies": { "playwright": "1.63.0" }
+}

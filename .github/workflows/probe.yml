@@ -1,0 +1,22 @@
+# 예약이 도는지만 보는 시험 (확인 후 지움)
+name: schedule-probe
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: push-data
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo "$(date -u +%FT%TZ) ${{ github.event_name }}" >> data/probe.txt
+          git add data/probe.txt
+          git commit -m "probe $(date -u +%FT%TZ)"
+          git pull --rebase && git push
