@@ -18,3 +18,4 @@
 {"lot":"율량동 주차타워","date":"2026-12-21","time":"00:03","readAt":"2026-12-20T15:03:52.853Z","total":107,"available":102,"status":"여유","sourceTime":null,"source":"https://parking.cjuc.or.kr/main","via":"cloud"}
 {"lot":"율량동 주차타워","date":"2026-12-22","time":"03:39","readAt":"2026-12-21T18:39:04.600Z","total":107,"available":105,"status":"여유","sourceTime":null,"source":"https://parking.cjuc.or.kr/main","via":"cloud"}
 {"lot":"율량동 주차타워","date":"2026-12-23","time":"01:30","readAt":"2026-12-22T16:30:06.706Z","total":107,"available":102,"status":"여유","sourceTime":null,"source":"https://parking.cjuc.or.kr/main","via":"cloud"}
+{"lot":"율량동 주차타워","date":"2026-12-24","time":"01:20","readAt":"2026-12-23T16:20:18.268Z","total":107,"available":97,"status":"여유","sourceTime":null,"source":"https://parking.cjuc.or.kr/main","via":"cloud"}
